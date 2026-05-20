@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SIMURIX Watches – Swiss Mechanical Watches | Canadian Brand</title>
+
+  <meta name="description" content="SIMURIX Watches is a Canadian mechanical watch brand inspired by Swiss precision, refined design, and timeless craftsmanship. Launching soon." />
+  <meta name="keywords" content="SIMURIX Watches, Canadian watch brand, mechanical watches, Swiss movement watches, luxury watches Canada, automatic watches" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://simurix.ca/" />
+
+  <meta name="google-site-verification" content="5QimUgRbVrMgyHGbItvb5MWwHf8asA9O74nET_7sMdI" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SIMURIX Watches – Swiss Mechanical Watches | Canadian Brand" />
+  <meta property="og:description" content="A Canadian mechanical watch brand inspired by Swiss precision and timeless craftsmanship. Launching soon." />
+  <meta property="og:image" content="https://simurix.ca/watch.jpg" />
+  <meta property="og:url" content="https://simurix.ca/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SIMURIX Watches – Swiss Mechanical Watches | Canadian Brand" />
+  <meta name="twitter:description" content="Canadian mechanical watches inspired by Swiss precision and timeless craftsmanship. Launching soon." />
+  <meta name="twitter:image" content="https://simurix.ca/watch.jpg" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FCF0QJ8QP0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-FCF0QJ8QP0");
+  </script>
+
+  <style>
+    :root {
+      --gold: #c99a4a;
+      --soft-gold: #e3c27a;
+      --black: #050505;
+      --charcoal: #111111;
+      --ivory: #f5efe3;
+      --text: #f3ead7;
+      --muted: #c9b99a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--black);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(to right, rgba(0,0,0,0.88), rgba(0,0,0,0.52), rgba(0,0,0,0.2)),
+        url("watch.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 48px 8%;
+    }
+
+    .hero-content {
+      max-width: 640px;
+    }
+
+    .eyebrow {
+      color: var(--soft-gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 6rem);
+      line-height: 0.95;
+      color: var(--ivory);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .subtitle {
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 36px;
+    }
+
+    .launch {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--soft-gold);
+      padding: 13px 24px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .launch:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    section {
+      padding: 90px 8%;
+      background: var(--charcoal);
+    }
+
+    .section-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      color: var(--ivory);
+      margin-bottom: 22px;
+      font-weight: 500;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+    }
+
+    .feature {
+      border: 1px solid rgba(201,154,74,0.35);
+      padding: 28px;
+      background: rgba(255,255,255,0.025);
+    }
+
+    .feature h3 {
+      color: var(--soft-gold);
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+      font-weight: 500;
+    }
+
+    .feature p {
+      font-size: 0.98rem;
+      margin-bottom: 0;
+    }
+
+    .email-box {
+      margin-top: 38px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .email-box input {
+      padding: 14px 16px;
+      min-width: 260px;
+      flex: 1;
+      border: 1px solid rgba(201,154,74,0.45);
+      background: #070707;
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .email-box button {
+      padding: 14px 22px;
+      border: 1px solid var(--gold);
+      background: var(--gold);
+      color: var(--black);
+      cursor: pointer;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    footer {
+      padding: 34px 8%;
+      background: #020202;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-keywords {
+      margin-top: 10px;
+      color: rgba(227,194,122,0.75);
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 800px) {
+      .hero {
+        padding: 40px 6%;
+        background:
+          linear-gradient(to bottom, rgba(0,0,0,0.82), rgba(0,0,0,0.45)),
+          url("watch.jpg") center/cover no-repeat;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 70px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Canadian Watch Brand • Swiss Mechanical Spirit</div>
+      <h1>SIMURIX Watches</h1>
+      <p class="subtitle">
+        Mechanical watches shaped by timeless design, Swiss movement tradition, and Canadian refinement.
+      </p>
+      <a href="#about" class="launch">Launching Soon</a>
+    </div>
+  </main>
+
+  <section id="about">
+    <div class="section-inner">
+      <h2>About SIMURIX Watches</h2>
+      <p>
+        SIMURIX Watches is a Canadian mechanical watch brand created for collectors who value precision,
+        restraint, and meaningful design. Inspired by Swiss horological traditions, SIMURIX combines refined
+        proportions, mechanical movements, and a warm luxury aesthetic.
+      </p>
+      <p>
+        Each design is guided by clarity, balance, and craftsmanship — from the architecture of the case to
+        the texture of the dial, the feel of the strap, and the presence of the watch on the wrist.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <h3>Swiss Mechanical Character</h3>
+          <p>Designed around reliable mechanical movement architecture and classic watchmaking proportions.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Canadian Brand Identity</h3>
+          <p>A Canadian watch brand with a focus on elegance, precision, and long-term collector value.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Refined Luxury Design</h3>
+          <p>Warm metals, balanced dials, premium straps, and restrained detailing for timeless wearability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="section-inner">
+      <h2>Be First to Know</h2>
+      <p>
+        SIMURIX Watches is preparing for launch. Join the early list for updates on the first collection.
+      </p>
+
+      <form class="email-box" name="simurix-signup" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="simurix-signup" />
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit">Notify Me</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 2026 SIMURIX Watches. All rights reserved.</div>
+    <div class="footer-keywords">
+      SIMURIX Watches | Canadian Watch Brand | Mechanical Watches
+    </div>
+  </footer>
+
+</body>
+</html>
